@@ -1,0 +1,14 @@
+[
+    {
+        "nome": "Mecânica Sala 01",
+        "professorId": 1
+    },
+    {
+        "nome": "Mecânica Sala 02",
+        "professorId": 1
+    },
+    {
+        "nome": "Mecatrônica Sala 01",
+        "professorId": 2
+    }
+]
